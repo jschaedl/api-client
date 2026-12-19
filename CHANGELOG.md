@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.1
+
+- `examples/_function.php` is no longer autoloaded for projects that install the library. It defined a global
+  `getEnvVarValue()` that calls `exit()` when an environment variable is missing; the examples still load it
+  through `autoload-dev`.
+- Support PHP 8.6.
+
 ## 0.2.0
 
 - **Breaking:** all classes move from `Api\` to `Jschaedl\ApiClient\`, and the sources from

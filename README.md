@@ -4,7 +4,7 @@
     <a href="https://github.com/jschaedl/api-client/actions">
         <img src="https://github.com/jschaedl/api-client/actions/workflows/ci.yaml/badge.svg" alt="ci status">
     </a>
-    <img src="https://img.shields.io/badge/php-8.2%20to%208.5-lightblue.svg" alt="php-8.2 to 8.5">
+    <img src="https://img.shields.io/badge/php-8.2%20to%208.6-lightblue.svg" alt="php-8.2 to 8.6">
     <a href="https://packagist.org/packages/jschaedl/api-client">
         <img src="https://poser.pugx.org/jschaedl/api-client/v/stable" alt="latest version">
     </a>
